@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Nos Casamos</title>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+  <!-- VIDEO -->
+  <video autoplay muted loop playsinline id="bg-video">
+    <source src="video.mp4" type="video/mp4">
+  </video>
+
+  <!-- MUSICA -->
+  <audio id="music" loop>
+    <source src="musica.mp3" type="audio/mp3">
+  </audio>
+
+  <button id="music-toggle">
+    🔊
+  </button>
+
+
+
+  <!-- CONTENIDO -->
+  <div class="overlay">
+
+    <div class="fade">
+
+      <h1>Graciela & Adrián</h1>
+
+      <p class="date">
+        30 de agosto 2026 a las 11 AM
+      </p>
+
+      <!-- CUENTA REGRESIVA -->
+      <div id="countdown">
+
+        <div>
+          <span id="days">00</span>
+          <small>Días</small>
+        </div>
+
+        <div>
+          <span id="hours">00</span>
+          <small>Hs</small>
+        </div>
+
+        <div>
+          <span id="minutes">00</span>
+          <small>Min</small>
+        </div>
+
+        <div>
+          <span id="seconds">00</span>
+          <small>Seg</small>
+        </div>
+
+      </div>
+
+      <p class="phrase">
+        “Era tu historia y se cruzó con la mía”
+      </p>
+
+      <!-- BOTONES -->
+      <div class="buttons">
+
+        <a href="https://maps.app.goo.gl/HJY9eMbB4MN2hfVp9" target="_blank" class="btn">
+          📍 Ver ubicación
+        </a>
+
+        <a href="https://chat.whatsapp.com/FWgm79nkgoF3izo3DYIJsg" target="_blank" class="btn">
+          ✅ Confirmar asistencia
+        </a>
+
+        <div id="regalo" class="gift-text">
+            El mejor regalo es compartir este día con vos 💖<br><br>
+            Si querés hacernos un mimo extra, podés colaborar con un regalito en efectivo.
+          </div>
+          
+          <a href="javascript:void(0)" class="btn gift" id="giftBtn">
+            🎁 Hacer un regalo
+          </a>
+
+          <p class="alias">
+            Alias: GRACI.1963
+          </p>
+
+          <img src="qr.png" alt="QR Mercado Pago" class="qr">
+      </div>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
